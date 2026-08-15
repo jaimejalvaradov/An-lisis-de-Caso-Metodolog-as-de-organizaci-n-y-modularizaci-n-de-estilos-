@@ -1,0 +1,40 @@
+@use "variables" as v;
+
+.benefits {
+  padding: 80px 24px;
+  background: v.$color-dark;
+}
+
+.benefit-list {
+  max-width: v.$container;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.benefit {
+  padding: 28px;
+  border: 1px solid #334155;
+  border-radius: v.$radius-card;
+  background: #162033;
+
+  &__icon {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    background: #1d4ed8;
+    color: white;
+    font-weight: bold;
+  }
+
+  &__title { color: white; margin-bottom: 8px; }
+  &__text { color: #94a3b8; }
+}
+
+@media (max-width: 800px) {
+  .benefit-list { grid-template-columns: 1fr; max-width: 520px; }
+}

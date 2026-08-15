@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PixelPerfect Studio - Cursos de desarrollo web">
+  <title>PixelPerfect Studio | Cursos Web</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="navbar__brand" href="#inicio">PixelPerfect<span class="navbar__brand-accent">Studio</span></a>
+      <button class="navbar__toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <ul class="navbar__menu">
+        <li><a class="navbar__link navbar__link--active" href="#inicio">Inicio</a></li>
+        <li><a class="navbar__link" href="#cursos">Cursos</a></li>
+        <li><a class="navbar__link" href="#nosotros">Nosotros</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero__content">
+        <span class="hero__eyebrow">APRENDE · PRACTICA · CREA</span>
+        <h1 class="hero__title">Aprende desarrollo web desde cero</h1>
+        <p class="hero__description">
+          Cursos prácticos para aprender a crear páginas web modernas,
+          ordenadas y fáciles de mantener.
+        </p>
+        <a class="hero__button" href="#cursos">Explorar cursos</a>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="hero__code">&lt;/&gt;</div>
+      </div>
+    </section>
+
+    <section class="courses" id="cursos">
+      <div class="section-heading">
+        <span class="section-heading__eyebrow">NUESTROS CURSOS</span>
+        <h2 class="section-heading__title">Elige por dónde comenzar</h2>
+        <p class="section-heading__description">Contenido simple y práctico para avanzar paso a paso.</p>
+      </div>
+
+      <div class="course-list">
+        <article class="course-card course-card--featured">
+          <span class="course-card__badge">Más elegido</span>
+          <div class="course-card__icon">HTML</div>
+          <span class="course-card__category">Desarrollo Web</span>
+          <h3 class="course-card__title">HTML + CSS</h3>
+          <p class="course-card__description">Aprende la estructura y los estilos básicos de una página web.</p>
+          <div class="course-card__details">
+            <span>⏱ 8 semanas</span><span>● Inicial</span>
+          </div>
+          <button class="course-card__button" type="button" data-course="HTML + CSS">Ver más</button>
+        </article>
+
+        <article class="course-card">
+          <div class="course-card__icon course-card__icon--yellow">JS</div>
+          <span class="course-card__category">Programación</span>
+          <h3 class="course-card__title">JavaScript</h3>
+          <p class="course-card__description">Agrega interacción y comportamiento dinámico a tus sitios.</p>
+          <div class="course-card__details">
+            <span>⏱ 6 semanas</span><span>● Inicial</span>
+          </div>
+          <button class="course-card__button" type="button" data-course="JavaScript">Ver más</button>
+        </article>
+
+        <article class="course-card">
+          <div class="course-card__icon course-card__icon--purple">SASS</div>
+          <span class="course-card__category">Estilos</span>
+          <h3 class="course-card__title">SASS y CSS</h3>
+          <p class="course-card__description">Organiza tus estilos con variables, nesting y archivos modulares.</p>
+          <div class="course-card__details">
+            <span>⏱ 5 semanas</span><span>● Intermedio</span>
+          </div>
+          <button class="course-card__button" type="button" data-course="SASS y CSS">Ver más</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="benefits" id="nosotros">
+      <div class="section-heading section-heading--light">
+        <span class="section-heading__eyebrow">¿POR QUÉ PIXELPERFECT?</span>
+        <h2 class="section-heading__title">Aprende haciendo</h2>
+      </div>
+      <div class="benefit-list">
+        <article class="benefit">
+          <div class="benefit__icon">✓</div>
+          <h3 class="benefit__title">Contenido práctico</h3>
+          <p class="benefit__text">Ejemplos sencillos para aplicar lo aprendido.</p>
+        </article>
+        <article class="benefit">
+          <div class="benefit__icon">◆</div>
+          <h3 class="benefit__title">Paso a paso</h3>
+          <p class="benefit__text">Avanza desde los conceptos básicos hasta proyectos.</p>
+        </article>
+        <article class="benefit">
+          <div class="benefit__icon">★</div>
+          <h3 class="benefit__title">Organización</h3>
+          <p class="benefit__text">Buenas prácticas para mantener tu código ordenado.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__text">PixelPerfect Studio · Proyecto académico 2026</p>
+  </footer>
+
+  <div class="modal" aria-hidden="true">
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal__close" type="button" aria-label="Cerrar">×</button>
+      <span class="modal__eyebrow">INFORMACIÓN DEL CURSO</span>
+      <h2 class="modal__title" id="modal-title">Curso</h2>
+      <p class="modal__text">Este curso está pensado para comenzar paso a paso y practicar con ejemplos.</p>
+      <button class="modal__button" type="button">Entendido</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

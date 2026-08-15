@@ -1,0 +1,9 @@
+@use "variables" as v;
+
+.footer {
+  padding: 25px;
+  text-align: center;
+  background: #020617;
+
+  &__text { color: #94a3b8; font-size: .85rem; }
+}

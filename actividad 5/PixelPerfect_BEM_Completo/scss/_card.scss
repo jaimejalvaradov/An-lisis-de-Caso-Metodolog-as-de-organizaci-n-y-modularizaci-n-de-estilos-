@@ -1,0 +1,74 @@
+@use "variables" as v;
+
+.course-card {
+  position: relative;
+  padding: 28px;
+  border: 1px solid #e2e8f0;
+  border-radius: v.$radius-card;
+  background: v.$color-surface;
+  box-shadow: v.$shadow-soft;
+  transition: transform .2s ease, box-shadow .2s ease;
+
+  &:hover { transform: translateY(-5px); box-shadow: v.$shadow-strong; }
+
+  &--featured { border: 2px solid v.$color-primary; }
+
+  &__badge {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    padding: 5px 9px;
+    border-radius: 999px;
+    background: #dbeafe;
+    color: v.$color-primary-dark;
+    font-size: .72rem;
+    font-weight: 800;
+  }
+
+  &__icon {
+    width: 58px;
+    height: 58px;
+    margin-bottom: 20px;
+    display: grid;
+    place-items: center;
+    border-radius: 14px;
+    background: #dbeafe;
+    color: v.$color-primary;
+    font-weight: 900;
+    font-family: monospace;
+
+    &--yellow { background: #fef3c7; color: v.$color-yellow; }
+    &--purple { background: #ede9fe; color: v.$color-purple; }
+  }
+
+  &__category {
+    color: v.$color-primary;
+    font-size: .75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+
+  &__title { margin: 7px 0 10px; font-size: 1.55rem; }
+
+  &__description { color: v.$color-muted; min-height: 72px; }
+
+  &__details {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+    color: v.$color-muted;
+    font-size: .85rem;
+  }
+
+  &__button {
+    width: 100%;
+    padding: 11px;
+    border: 0;
+    border-radius: v.$radius-small;
+    background: v.$color-primary;
+    color: white;
+    font-weight: 700;
+
+    &:hover { background: v.$color-primary-dark; }
+  }
+}

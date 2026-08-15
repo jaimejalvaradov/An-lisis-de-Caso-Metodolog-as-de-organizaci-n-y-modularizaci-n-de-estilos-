@@ -1,0 +1,62 @@
+@use "variables" as v;
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255,255,255,.96);
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.navbar {
+  max-width: v.$container;
+  margin: auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  &__brand {
+    color: v.$color-dark;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 800;
+  }
+
+  &__brand-accent { color: v.$color-primary; }
+
+  &__menu {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+  }
+
+  &__link {
+    color: v.$color-muted;
+    text-decoration: none;
+    font-weight: 600;
+
+    &:hover, &--active { color: v.$color-primary; }
+  }
+
+  &__toggle { display: none; background: none; border: 0; font-size: 1.5rem; }
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    position: relative;
+    &__toggle { display: block; }
+    &__menu {
+      display: none;
+      position: absolute;
+      top: 64px;
+      left: 0;
+      right: 0;
+      padding: 20px 24px;
+      background: white;
+      flex-direction: column;
+      box-shadow: v.$shadow-soft;
+      &--open { display: flex; }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+@use "variables" as v;
+
+.hero {
+  max-width: v.$container;
+  min-height: 520px;
+  margin: auto;
+  padding: 80px 24px;
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  align-items: center;
+  gap: 50px;
+
+  &__content { max-width: 650px; }
+
+  &__eyebrow {
+    color: v.$color-primary;
+    font-size: .8rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+  }
+
+  &__title {
+    margin: 14px 0 18px;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    line-height: 1.05;
+    letter-spacing: -2px;
+  }
+
+  &__description {
+    max-width: 580px;
+    color: v.$color-muted;
+    font-size: 1.1rem;
+    margin-bottom: 28px;
+  }
+
+  &__button {
+    display: inline-block;
+    padding: 13px 22px;
+    background: v.$color-primary;
+    color: white;
+    border-radius: v.$radius-small;
+    text-decoration: none;
+    font-weight: 700;
+
+    &:hover { background: v.$color-primary-dark; }
+  }
+
+  &__visual {
+    min-height: 300px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, v.$color-dark, #1e3a8a);
+    display: grid;
+    place-items: center;
+    box-shadow: v.$shadow-strong;
+  }
+
+  &__code {
+    color: v.$color-accent;
+    font-family: monospace;
+    font-size: 7rem;
+    font-weight: bold;
+  }
+}
+
+@media (max-width: 800px) {
+  .hero { grid-template-columns: 1fr; padding-top: 55px; }
+  .hero__visual { min-height: 210px; }
+}
