@@ -33,10 +33,9 @@ La carpeta `scss/` está dividida por responsabilidad:
 `styles.css` es la versión compilada que utiliza el navegador.
 
 ## Cómo abrir
-1. Descomprimir el proyecto.
 2. Abrir `index.html`.
 3. Probar los enlaces del menú.
-4. Presionar "Ver más" en las cards para abrir la información del curso.
-5. En una ventana pequeña, probar el botón del menú.
+3. Presionar "Ver más" en las cards para abrir la información del curso.
+4. En una ventana pequeña, probar el botón del menú.
 
 No necesita servidor, base de datos ni conexión externa.
